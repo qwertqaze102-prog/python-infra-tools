@@ -1,5 +1,11 @@
 # Python Infra Tools
 
+**Stack skills:** `Python · Linux · Git`
+
+> Full portfolio stack: Linux · Docker · Kubernetes · Jenkins · GitLab CI · Ansible · Terraform · Prometheus · Grafana · Zabbix · Nginx · Git · Python · Bash · PowerShell
+>
+> Hub: https://github.com/qwertqaze102-prog/devops-portfolio-hub
+
 Small Python utilities for ops work:
 - HTTP health checker with retries
 - inventory CSV → JSON converter
