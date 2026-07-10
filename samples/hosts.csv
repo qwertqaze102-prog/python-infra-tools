@@ -1,0 +1,4 @@
+name,ip,role,env
+web-01,10.0.0.11,web,prod
+db-01,10.0.0.21,db,prod
+mon-01,10.0.0.31,monitoring,prod
